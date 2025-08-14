@@ -1,0 +1,105 @@
+/* Import Google Fonts for a more modern look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #eef2f5; /* Light gray background for a clean look */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Use min-height to handle forms of different sizes */
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box; /* Ensure padding is included in width/height calculations */
+}
+
+.container {
+    background: #ffffff; /* White background for the card */
+    padding: 40px;
+    border-radius: 15px; /* Softer, more modern rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Deeper, softer shadow for a floating effect */
+    width: 100%;
+    max-width: 450px; /* Increase max-width for better visual balance */
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333333; /* Darker text for better readability */
+    font-weight: 600; /* Bolder title */
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555555;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0; /* Lighter border color */
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for focus effect */
+    box-sizing: border-box;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #6a1b9a; /* Vibrant accent color on focus */
+    outline: none;
+    box-shadow: 0 0 8px rgba(106, 27, 154, 0.2); /* Soft shadow on focus */
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    background: #6a1b9a; /* Primary button color */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Added transform for a subtle press effect */
+}
+
+form button:hover {
+    background: #4a148c; /* Darker shade on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+form button:active {
+    transform: translateY(0); /* Press effect */
+}
+
+#result {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#result[style*="green"] {
+    background-color: #e8f5e9; /* Light green background for success */
+    color: #2e7d32; /* Dark green text */
+}
+
+#result[style*="red"] {
+    background-color: #ffebee; /* Light red background for error */
+    color: #c62828; /* Dark red text */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+        border-radius: 0; /* Remove border-radius on small screens for a full-width look */
+        box-shadow: none; /* Remove shadow on small screens */
+    }
+}

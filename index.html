@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter Eligibility Check</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Voter Registration Form</h2>
+        <form id="voterForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+            
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" placeholder="123 Main Street, Anytown" required></textarea>
+            
+            <label for="idProof">Upload ID Proof:</label>
+            <input type="file" id="idProof" name="idProof" accept=".jpg, .png, .pdf">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="johndoe@example.com" required>
+
+            <button type="submit">Check Eligibility</button>
+        </form>
+        <p id="result"></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
